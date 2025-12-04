@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+
+
+        overflow-x: hidden;
+        background: #ffffff;
+        font-family: 'Roboto', sans-serif;
+    }
+
+    /* FIXED LAYOUT WRAPPER */
+    .page-container {
+        width: 430px;   /* your design width */
+        margin: 0 auto;
+        transform-origin: top left;
+        background: #ffffff;
+    }
+
+    /* AUTO SCALE ON SMALL MOBILES */
+    @media (max-width: 430px) {
+        .page-container {
+            transform: scale(calc(100vw / 430));
+        }
+    }
+
+    /* MAIN DESIGN CSS */
+    .header {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .logo {
+        max-width: 280px;
+    }
+
+    .hero {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .character {
+        width: 280px;
+        max-width: 100%;
+    }
+
+    .right {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 350px;
+    }
+
+    .service {
+        padding: 12px 20px;
+        border: 1px solid #e59b3b;
+        border-radius: 50px;
+        background: #fff3e4;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .text-section {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .text-section h2 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    .text-section p {
+        margin: 5px 0 0;
+        font-size: 22px;
+        color: #e48720;
+        font-weight: 700;
+    }
+
+    .cta-section {
+        text-align: center;
+        margin: 25px 0 40px;
+    }
+
+    .cta-btn {
+        background: #e48720;
+        color: white;
+        padding: 14px 28px;
+        border-radius: 40px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="page-container">
+
+
+    <section class="hero">
+        
+        <div class="right">
+            <div class="service">Brand Consultancy</div>
+            <div class="service">Brand Development</div>
+            <div class="service">Media Planning & Buying</div>
+            <div class="service">Digital Marketing</div>
+            <div class="service">Graphic & Motion Graphic</div>
+        </div>
+    </section>
+
+    <section class="text-section">
+        <h2>Transform Your Brand</h2>
+        <p>With Ai Marketing Agency.</p>
+    </section>
+
+    <div class="cta-section">
+        <a href="#" class="cta-btn">EXPLORE LAXMI MEDIA</a>
+    </div>
+
+</div>
+
+</body>
+</html>
